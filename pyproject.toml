@@ -1,0 +1,17 @@
+[project]
+name = "gen-ai-server"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.9"
+dependencies = [
+    "deepseek>=1.0.0",
+    "fastapi>=0.121.1",
+    "generativeai>=0.0.1",
+    "google-genai>=1.47.0",
+    "httpx>=0.28.1",
+    "openai>=2.7.2",
+    "protobuf>=6.33.0",
+    "python-dotenv>=1.2.1",
+    "slowapi>=0.1.9",
+    "uvicorn>=0.38.0",
+]
